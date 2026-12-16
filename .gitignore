@@ -1,0 +1,11 @@
+bin/
+obj/
+dist/
+previews/
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+*.tmp
+Thumbs.db
