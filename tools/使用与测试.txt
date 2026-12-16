@@ -1,4 +1,4 @@
-﻿GPTLaunch 1.1   |   Windows x64 · .NET Framework 4.8
+﻿GPTLaunch   |   Windows x64 · .NET Framework 4.8
 
 先在文件资源管理器打开本文件夹，保留这个说明窗口，保存 ChatGPT 和 Codex 中的工作。
 试用面板无需退出 ChatGPT。真正重启会中断当前 Codex 任务。
